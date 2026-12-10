@@ -5,6 +5,9 @@ import Login from '../features/auth/Login.jsx';
 import Signup from '../features/auth/Signup.jsx';
 import './global.css';
 import './header.css';
+import planeLogo from '../assets/plane.webp';
+import createIcon from '../assets/createNewEmail.png';
+import listIcon from '../assets/list.svg';
 
 const Sidebar = () => {
   const location = useLocation();
@@ -16,17 +19,17 @@ const Sidebar = () => {
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">
-        <span className="logo-icon">✈</span>
+        <img src={planeLogo} alt="MailPilot logo" className="logo-icon" />
         <span className="logo-text">MailPilot</span>
       </div>
 
       <nav className="sidebar-nav">
         <Link to="/create" className={`nav-link${isCreate ? ' active' : ''}`}>
-          <span className="nav-icon">✉</span>
+          <img src={createIcon} alt="" className="nav-icon nav-icon--create" />
           Create
         </Link>
         <Link to="/list" className={`nav-link${isList ? ' active' : ''}`}>
-          <span className="nav-icon">☰</span>
+          <img src={listIcon} alt="" className="nav-icon nav-icon--list" />
           Email List
         </Link>
       </nav>

@@ -72,12 +72,12 @@ const MainCard = () => {
             </div>
 
             <div className="form-group">
-              <label className="field-label" htmlFor="course">Course</label>
+              <label className="field-label" htmlFor="course">Subject</label>
               <input
                 id="course"
                 type="text"
                 className="field-input"
-                placeholder="Course name or subject"
+                placeholder="Weekly check-in reminder"
                 {...register('course', { required: true })}
               />
             </div>
